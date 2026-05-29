@@ -1,0 +1,78 @@
+{
+  "top_suspicious_signals": [
+    {
+      "feature": "suspicious_tld",
+      "weight": 4.993931383895248
+    },
+    {
+      "feature": "digit_letter_ratio",
+      "weight": 3.7694269286013595
+    },
+    {
+      "feature": "brand_impersonation_score",
+      "weight": 1.6770860726947325
+    },
+    {
+      "feature": "uses_ip_host",
+      "weight": 1.5267096145079486
+    },
+    {
+      "feature": "num_hyphens",
+      "weight": 1.4618910241245229
+    },
+    {
+      "feature": "has_login_keyword",
+      "weight": 0.6768155045626348
+    },
+    {
+      "feature": "has_free_keyword",
+      "weight": 0.6717956129193831
+    },
+    {
+      "feature": "has_verify_keyword",
+      "weight": 0.5735047754838286
+    }
+  ],
+  "top_legitimate_signals": [
+    {
+      "feature": "special_char_ratio",
+      "weight": -15.91120835964079
+    },
+    {
+      "feature": "has_https",
+      "weight": -1.7497867461968994
+    },
+    {
+      "feature": "has_at_symbol",
+      "weight": 0.0
+    },
+    {
+      "feature": "query_length",
+      "weight": 0.0
+    },
+    {
+      "feature": "path_length",
+      "weight": 0.07558983715960917
+    },
+    {
+      "feature": "url_length",
+      "weight": 0.13193312101120624
+    },
+    {
+      "feature": "num_digits",
+      "weight": 0.22098130025061438
+    },
+    {
+      "feature": "has_bank_keyword",
+      "weight": 0.23441019812062913
+    },
+    {
+      "feature": "num_subdomains",
+      "weight": 0.29623975221042925
+    },
+    {
+      "feature": "num_dots",
+      "weight": 0.2962397522104293
+    }
+  ]
+}
