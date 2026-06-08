@@ -11,7 +11,9 @@
 
 **Real-time phishing URL detection with an interactive cyber-themed dashboard, authentication, analytics, and scan history.**
 
-[Features](#-features) · [Tech Stack](#-tech-stack) · [Installation](#-installation) · [Usage](#-usage) · [Project Structure](#-project-structure)
+**Topics:** `python` `machine-learning` `streamlit` `cybersecurity` `phishing-detection` `scikit-learn`
+
+[Features](#-features) · [Tech Stack](#-tech-stack) · [Installation](#-installation) · [Usage](#-usage) · [Screenshots](#-screenshots)
 
 </div>
 
@@ -142,6 +144,19 @@ phishingDetection/
 `dataset/url_dataset.csv` contains:
 - `url` — Full URL string
 - `label` — `legitimate` or `suspicious`
+
+---
+
+## 📸 Screenshots
+
+> Add screenshots after running `streamlit run app.py`.
+> Save images in `screenshots/` and update paths below.
+
+```markdown
+![Login Dashboard](./screenshots/login.png)
+![URL Scanner](./screenshots/scanner.png)
+![Analytics](./screenshots/analytics.png)
+```
 
 ---
 
